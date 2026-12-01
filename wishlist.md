@@ -29,7 +29,7 @@ permalink: /wishlist/
 
 ## Hawaiihemden
 
-* [Beachside Blossom](https://kahala.com/products/beachside-blossom?variant=45160061567033)
-* [Laniakea](https://kahala.com/products/laniakea-ss-shirt?variant=45049579700281)
+* [Beachside Blossom Größe L](https://kahala.com/products/beachside-blossom?variant=45160061567033)
+* [Laniakea Größe L](https://kahala.com/products/laniakea-ss-shirt?variant=45049579700281)
 
 ## Sonstiges
