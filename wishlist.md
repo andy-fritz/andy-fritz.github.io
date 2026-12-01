@@ -14,8 +14,6 @@ permalink: /wishlist/
 
 ## 3d Printing und Co
 
-* [iFixit Lötstation](https://www.ifixit.com/de-de/products/fixhub-soldering-toolkit)
-* [FixHub Lötspitze konisch-spitz](https://www.ifixit.com/de-de/products/fixhub-soldering-iron-cone-tip)
 * [3D Druck, Gewindeeinsätze](https://www.reichelt.de/de/de/shop/produkt/3d_druck_gewindeeinsaetze_m2_m3_m4_m5_270_stueck-332221)
 
 ### Home Assist
@@ -35,5 +33,3 @@ permalink: /wishlist/
 * [Laniakea](https://kahala.com/products/laniakea-ss-shirt?variant=45049579700281)
 
 ## Sonstiges
-
-* 2x [Fürthermare - Wasserlandschaft Normaltarif](https://www.fuerthermare.de/informationen/gutscheinshop)
