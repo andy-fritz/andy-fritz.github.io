@@ -33,3 +33,5 @@ permalink: /wishlist/
 * [Laniakea Größe L](https://kahala.com/products/laniakea-ss-shirt?variant=45049579700281)
 
 ## Sonstiges
+
+* [Tobii Tracker 6](https://gaming.tobii.com/product/tobii-tracker-6/)
